@@ -9,6 +9,7 @@ both work for all enrolled students.
 As more crews and students in our team need to access to our servers when off campus, please follow the steps to finish settings for UTS VPN:
 1.       Access https://vpn.uts.edu.au/my.policy and login with your UTS ID
 ![](https://github.com/yuleisui/groupmeeting/blob/master/imgs/1.jpg)
+
  For windows and mac users, you need to
 (1) install F5 firewall first, then click
 
