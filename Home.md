@@ -38,7 +38,10 @@ https://ihpc.research.uts.edu.au/pages/documentation_rhel75
 5.       https://ihpc.research.uts.edu.au/authentication/login
 ![](https://github.com/yuleisui/groupmeeting/blob/master/imgs/6.jpg)
 ![](https://github.com/yuleisui/groupmeeting/blob/master/imgs/7.jpg)
+
+Then we use ssh command with your account and pswd on the server to access our server. the IP address of our server is : 10.64.129.18 or by the hostname: eres-sm-pad1.itd.int.uts.edu.au
+
 ![](https://github.com/yuleisui/groupmeeting/blob/master/imgs/8.jpg)
-Then we use ssh command with your account and pswd on the server to access our server. the IP address of our server is : 10.64.129.18 or by the host name: eres-sm-pad1.itd.int.uts.edu.au
+
 ![](https://github.com/yuleisui/groupmeeting/blob/master/imgs/9.jpg)
 ![](https://github.com/yuleisui/groupmeeting/blob/master/imgs/10.jpg)
